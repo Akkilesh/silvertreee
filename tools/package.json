@@ -1,0 +1,7 @@
+{
+  "name": "silvertreee-build",
+  "private": true,
+  "description": "Rebuilds assets/dist/ (bundled CSS and JS). Run: npm install && node build.js",
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "clean-css": "^5.3.3", "purgecss": "^9.1.0" }
+}

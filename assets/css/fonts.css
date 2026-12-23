@@ -1,0 +1,24 @@
+@font-face{font-family:"Roboto-Bold";src:url(../fonts/Roboto-Bold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Roboto-Regular";src:url(../fonts/Roboto-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Roboto-Medium";src:url(../fonts/Roboto-Medium.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Roboto-SemiBold";src:url(../fonts/Roboto-SemiBold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";font-weight:400;src:url(../fonts/bvp-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Be Vietnam Pro";font-weight:500;src:url(../fonts/bvp-500.woff2) format("woff2");font-display:swap}
+/* Icon subsets: only the glyphs listed here exist in the font files.
+   To add an icon, prefer an inline SVG; otherwise re-subset the font. */
+@font-face{font-family:"FA Subset";font-weight:900;src:url(../fonts/icons-fa.woff2) format("woff2");font-display:block}
+@font-face{font-family:"BI Subset";src:url(../fonts/icons-bi.woff2) format("woff2");font-display:block}
+.fas,.fa-solid{display:inline-block;font-family:"FA Subset";font-weight:900;font-style:normal;font-variant:normal;line-height:1;text-rendering:auto;-webkit-font-smoothing:antialiased}
+.bi::before{display:inline-block;font-family:"BI Subset";font-weight:400;font-style:normal;line-height:1;vertical-align:-.125em;-webkit-font-smoothing:antialiased}
+.fa-award:before{content:"\f559"}
+.fa-bullhorn:before{content:"\f0a1"}
+.fa-handshake:before{content:"\f2b5"}
+.fa-id-badge:before{content:"\f2c1"}
+.fa-images:before{content:"\f302"}
+.fa-lightbulb:before{content:"\f0eb"}
+.fa-microphone-alt:before{content:"\f3c9"}
+.fa-utensils:before{content:"\f2e7"}
+.fa-volume-mute:before{content:"\f6a9"}
+.fa-volume-up:before{content:"\f028"}
+.fa-arrow-down:before{content:"\f063"}
+.bi-download::before{content:"\f30a"}
