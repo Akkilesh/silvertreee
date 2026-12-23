@@ -3,45 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="keywords"
-      content="HTML Template, site template, seo, marketing, creative, corporate, modern, multipurpose, one page, business, responsive, minimal, saas, startup"
-    />
-    <meta name="author" content="LiquidThemes" />
+    <title>Silvertreee | Experiential Marketing &amp; Event Agency, Mumbai</title>
     <meta
       name="description"
-      content="Hub is a HTML template with high performance, and award-winning design collection."
+      content="Silvertreee Media Solutions is a 360° experiential marketing agency in Mumbai offering end-to-end conferences, exhibitions, awards, MICE, product launches and virtual events."
     />
-    <meta property="og:title" content="Hub HTML template" />
+    <meta name="author" content="Silvertreee Media Solutions Pvt Ltd" />
+    <link rel="canonical" href="https://silvertreee.in/" />
+    <meta property="og:title" content="Silvertreee | Experiential Marketing &amp; Event Agency" />
     <meta
       property="og:description"
-      content="Hub is a HTML template with high performance, and award-winning design collection."
+      content="End-to-end conferences, exhibitions, awards, MICE, product launches and virtual events."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="./assets/images/common/og-image.jpg" />
+    <meta property="og:url" content="https://silvertreee.in/" />
+    <meta property="og:image" content="https://res.cloudinary.com/djfnld6m7/video/upload/so_2,f_jpg,q_auto,w_1280/v1773058664/showreel_xjymhm.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#262626" />
+    <link rel="icon" href="./assets/images/favicon.png" type="image/png" />
 
+    <link rel="preconnect" href="https://res.cloudinary.com" />
     <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/liquid-icon/lqd-essentials/lqd-essentials.min.css"
+      rel="preload"
+      as="image"
+      fetchpriority="high"
+      href="https://res.cloudinary.com/djfnld6m7/video/upload/so_2,f_auto,q_auto,w_1280/v1773058664/showreel_xjymhm.jpg"
     />
-    <link rel="stylesheet" href="./assets/css/theme.min.css" />
-    <link rel="stylesheet" href="./assets/css/demo/asymmetric-9.css" />
-    <link rel="stylesheet" href="./assets/css/demo/start-hub-x.css">
-    <link rel="stylesheet" href="./assets/css/utility.min.css">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/Roboto-SemiBold.woff2" />
+    <link rel="preload" as="script" href="./assets/dist/vendor.min.js" />
+    <link rel="preload" as="script" href="./assets/js/theme.min.js" />
 
-    <link rel="stylesheet" href="./assets/css/demo/saas.css" />
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500&family=Playfair+Display&family=IBM+Plex+Sans:wght@500;600;700&family=Space+Grotesk:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@latest/font/bootstrap-icons.css">
-
+    <!-- Theme + utilities + swiper + icons, built by tools/build.js -->
+    <link rel="stylesheet" href="./assets/dist/bundle.min.css" />
 
 <style>
 
@@ -269,27 +262,6 @@ body.modal-open {
 }
 </style>
 
-<style>
-  /* body{
-    display: none;
-  } */
-</style>
-
-<script>
-  // Initialize EmailJS with v4+ syntax
-  document.addEventListener('DOMContentLoaded', function() {
-    emailjs.init({
-      publicKey: "OUqEl4GyQtu7PPwJT", // Use publicKey instead of just init
-      blockHeadless: true,
-      limitRate: {
-        id: 'magic-form',
-        throttle: 10000
-      }
-    });
-  });
-</script>
-
-<script defer type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
 
 
@@ -303,7 +275,6 @@ body.modal-open {
 
         <link rel="stylesheet" href="./assets/css/style.css">
 
-          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
 
           <style>
@@ -445,9 +416,6 @@ body.modal-open {
       margin-top: 0;
     }
 
-    .swiper-pagination{
-      display: none !important;
-    }
 
     .swiper-button-next:after, .swiper-button-prev:after {
       font-size: 1.5rem;
@@ -465,32 +433,19 @@ body.modal-open {
       right: 10px;
     }
 
-    /* Pagination */
-    .swiper-pagination-bullet {
-      width: 12px;
-      height: 12px;
-      background: #555;
-      opacity: 1;
-      transition: all 0.3s ease;
-    }
-
-    .swiper-pagination-bullet-active {
-      background: #ff0000;
-      transform: scale(1.3);
-    }
 
     /* Popup Modal */
     .modal-overlay {
       position: fixed;
-      top: 37%;
+      top: 0;
       left: 0;
       width: 100%;
-      height: 230px;
-      /* background: rgba(0, 0, 0, 0.95); */
+      height: 100%;
+      background: rgba(0, 0, 0, 0.9);
       display: none;
       justify-content: center;
       align-items: center;
-      z-index: 9999;
+      z-index: 100000;
       opacity: 0;
       transition: opacity 0.3s ease;
     }
@@ -516,7 +471,6 @@ body.modal-open {
 
     .modal-content iframe {
       width: 100%;
-      height: 560px;
       display: block;
     }
 
@@ -562,9 +516,6 @@ body.modal-open {
         padding: 0 15px;
       }
       
-      .modal-content iframe {
-        height: 400px;
-      }
       
       .swiper-button-next, .swiper-button-prev {
         width: 30px;
@@ -589,43 +540,11 @@ body.modal-open {
         font-size: 1.8rem;
       }
       
-      .modal-content iframe {
-        height: 250px;
-      }
     }
   </style>
 
 
-    <title>Silvertreee</title>
-    <link rel="icon" href="./assets/images/top-logo.png" type="image/png">
   </head>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-  const form = document.getElementById('magic-form');
-  
-  if (form) {
-    form.addEventListener('submit', function(event) {
-      event.preventDefault(); // Prevent default form submission
-      
-      console.log('Form submitted, sending via EmailJS...');
-      
-      // Send form using EmailJS v4+
-      emailjs.sendForm('service_dojvmrb', 'template_qt5e4vt', this)
-        .then(function(response) {
-          console.log('SUCCESS!', response.status, response.text);
-          alert("Thank you! Your message has been sent.");
-          form.reset(); // Reset form
-        }, function(error) {
-          console.log('FAILED...', error);
-          alert("Oops! Something went wrong. Please try again.");
-        });
-    });
-  } else {
-    console.error('Form with ID "magic-form" not found!');
-  }
-});
-</script>
 
 
   <body
@@ -691,12 +610,14 @@ document.addEventListener('DOMContentLoaded', function() {
           >
             <div class="w-30percent flex items-center p-0 sm:w-50percent">
               <div class="module-logo flex navbar-brand-plain py-10">
-                <a class="navbar-brand flex p-0 relative" href="#" rel="home">
+                <a class="navbar-brand flex p-0 relative" href="#banner" rel="home" aria-label="Silvertreee home">
                   <span class="navbar-brand-inner post-rel">
-                    <img loading="lazy"
+                    <img
                       class="logo-default"
-                      src="./assets/images/top-logo.png"
-                      alt="Asymmetric nine"
+                      src="./assets/images/top-logo.webp"
+                      width="480"
+                      height="114"
+                      alt="Silvertreee Media Solutions Private Limited"
                     />
                   </span>
                 </a>
@@ -769,7 +690,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
                     <li>
      <a
-                    href="javascript:void(0)" style="    font-size: 1rem;
+                    href="./assets/pdf/creds.pdf" download="Silvertreee-Creds.pdf" style="    font-size: 1rem;
     padding: 0.6rem 1.75rem;" id="downloadCreds"
                     class="button btn text-14 font-bold uppercase leading-1em tracking-1 text-black border-2 rounded-100 whitespace-nowrap text-white border-white bg-white-0 mr-10"
                     
@@ -805,6 +726,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     data-bs-target="#lqd-drawer-main-navigation"
                     aria-expanded="false"
                     aria-controls="lqd-drawer-main-navigation"
+                    aria-label="Toggle menu"
                   >
                     <span class="bars inline-block relative z-1">
                       <span class="bars-inner flex flex-col w-full h-full">
@@ -892,33 +814,16 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="link-black main-nav flex reset-ul lqd-menu-counter-right lqd-menu-items-block main-nav-hover-fade-inactive"
                                   data-submenu-options='{"toggleType": "slide", "handler": "click"}'
                                 >
-                                  <li>
-                                    <a class="text-38" href="#banner">Home</a>
-                                  </li>
-                                  <li>
-                                    <a class="text-38" href="#our-services">
-                                      <span>Our Services</span>
-                                   
-                                    </a>
-                                  </li>
-                                  <li>
-                                    <a class="text-38" href="#case-studies">
-                                      <span>Case Studies</span>
-                                   
-                                    </a>
-                                  </li>
-                                  <li>
-                                    <a class="text-38" href="#testimonials">
-                                      <span>Testimonials</span>
-                                   
-                                    </a>
-                                  </li>
-                                  <li>
-                                    <a class="text-38" href="#contact">
-                                      <span>Contact</span>
-                                   
-                                    </a>
-                                  </li>
+                                  <li><a class="text-38" href="#banner">Home</a></li>
+                                  <li><a class="text-38" href="#about">About Us</a></li>
+                                  <li><a class="text-38" href="#our-services">Our Services</a></li>
+                                  <li><a class="text-38" href="#video_section">Portfolio Videos</a></li>
+                                  <li><a class="text-38" href="#our-work">Our Work</a></li>
+                                  <li><a class="text-38" href="#test">Testimonials</a></li>
+                                  <li><a class="text-38" href="#clientel">Clientele</a></li>
+                                  <li><a class="text-38" href="#features">Team</a></li>
+                                  <li><a class="text-38" href="#contact">Contact</a></li>
+                                  <li><a class="text-38" href="./assets/pdf/creds.pdf" download="Silvertreee-Creds.pdf">Download Creds</a></li>
                                 </ul>
                               </div>
                             </div>
@@ -940,197 +845,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
           </div>
         </div>
-        <div style="display: none;"
-          class="lqd-stickybar-wrap lqd-stickybar-left flex-col items-center justify-between"
-        >
-          <div class="flex items-center">
-            <div
-              class="ld-module-sd ld-module-sd-hover ld-module-sd-left flex-grow-1 items-start"
-            >
-              <button
-                class="nav-trigger style-6 txt-left collapsed text-13 font-normal p-0 flex relative items-center justify-center"
-                type="button"
-                data-lqd-interactive-color="true"
-                data-ld-toggle="true"
-                data-bs-toggle-options='{"cloneTriggerInTarget": false, "type": "click"}'
-                data-bs-toggle="collapse"
-                data-bs-target="#lqd-drawer-stickybar-left"
-                aria-expanded="false"
-                aria-controls="lqd-drawer-stickybar-left"
-              >
-                <span class="bars inline-block relative z-1">
-                  <span class="bars-inner flex flex-col w-full h-full">
-                    <span class="bar inline-block relative"></span>
-                    <span class="bar inline-block relative"></span>
-                    <span class="bar inline-block relative"></span>
-                  </span>
-                </span>
-              </button>
-              <div
-                class="ld-module-dropdown collapse absolute lqd-drawer-stickybar-left w-880"
-                id="lqd-drawer-stickybar-left"
-              >
-                <div class="ld-sd-wrap">
-                  <div
-                    class="w-full min-h-100vh flex flex-row justify-start items-stretch py-100 px-135 module-left-side"
-                  >
-                    <div class="w-30percent flex flex-col justify-between">
-                      <div class="flex flex-col">
-                        <div class="pb-35 ld-fancy-heading relative">
-                          <h2
-                            class="ld-fh-element text-16 m-0 text-black-30 inline-block relative"
-                          >
-                            Social
-                          </h2>
-                        </div>
-                        <div
-                          class="lqd-fancy-menu lqd-custom-menu relative lqd-menu-td-none lqd-magnetic-items"
-                        >
-                          <ul class="reset-ul">
-                            <li class="mb-25">
-                              <a class="text-16 text-black" href="#">
-                                <span
-                                  class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
-                                ></span>
-                                <span>Facebook</span>
-                              </a>
-                            </li>
-                            <li class="mb-25">
-                              <a class="text-16 text-black" href="#">
-                                <span
-                                  class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
-                                ></span>
-                                <span>Behance</span>
-                              </a>
-                            </li>
-                            <li class="mb-25">
-                              <a class="text-16 text-black" href="#">
-                                <span
-                                  class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
-                                ></span>
-                                <span>Dribble</span>
-                              </a>
-                            </li>
-                            <li class="mb-25">
-                              <a class="text-16 text-black" href="#">
-                                <span
-                                  class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
-                                ></span>
-                                <span>Instagram</span>
-                              </a>
-                            </li>
-                            <li>
-                              <a class="text-16 text-black" href="#">
-                                <span
-                                  class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
-                                ></span>
-                                <span>Youtube</span>
-                              </a>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                      <div class="flex flex-col">
-                        <div class="ld-fancy-heading relative">
-                          <h2
-                            class="ld-fh-element text-16 m-0 text-black-30 inline-block relative"
-                          >
-                            Get in touch
-                          </h2>
-                        </div>
-                        <div class="ld-fancy-heading relative">
-                          <div
-                            class="ld-fh-element mb-0/5em inline-block relative text-20 leading-1em"
-                          >
-                            <span class="text-black">info@liquid.com</span>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="flex flex-col sm:order-first">
-                      <div class="pb-30 ld-fancy-heading relative">
-                        <h2
-                          class="ld-fh-element text-16 text-black-30 inline-block relative"
-                        >
-                          Menu
-                        </h2>
-                      </div>
-                      <div class="module-primary-nav flex">
-                        <div
-                          class="navbar-collapse inline-flex p-0 lqd-submenu-default-style lqd-magnetic-items"
-                          aria-expanded="false"
-                          role="navigation"
-                        >
-                          <ul
-                            class="link-black main-nav flex reset-ul lqd-menu-counter-right lqd-menu-items-block main-nav-hover-fade-inactive"
-                            data-submenu-options='{"toggleType": "slide", "handler": "click"}'
-                            data-localscroll="true"
-                            data-localscroll-options='{"itemsSelector":">li > a", "offset": 85}'
-                          >
-                            <li>
-                              <a class="text-38" href="#banner"> Home </a>
-                            </li>
-                            <li>
-                              <a class="text-38" href="#our-services">
-                                Our Services
-                                <span
-                                  class="link-icon inline-flex hide-if-empty right-icon"
-                                >
-                                  <i
-                                    class="lqd-icn-ess icon-ion-ios-arrow-down"
-                                  ></i>
-                                </span>
-                              </a>
-                            </li>
-                            <li>
-                              <a class="text-38" href="#case-studies">
-                                Case Studies
-                                <span
-                                  class="link-icon inline-flex hide-if-empty right-icon"
-                                >
-                                  <i
-                                    class="lqd-icn-ess icon-ion-ios-arrow-down"
-                                  ></i>
-                                </span>
-                              </a>
-                            </li>
-                            <li>
-                              <a class="text-38" href="#testimonials">
-                                Testimonials
-                                <span
-                                  class="link-icon inline-flex hide-if-empty right-icon"
-                                >
-                                  <i
-                                    class="lqd-icn-ess icon-ion-ios-arrow-down"
-                                  ></i>
-                                </span>
-                              </a>
-                            </li>
-                            <li>
-                              <a class="text-38" href="#contact">
-                                Contact
-                                <span
-                                  class="link-icon inline-flex hide-if-empty right-icon"
-                                >
-                                  <i
-                                    class="lqd-icn-ess icon-ion-ios-arrow-down"
-                                  ></i>
-                                </span>
-                              </a>
-                            </li>
-                          </ul>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="lqd-module-backdrop"></div>
-            </div>
-          </div>
-       
-       
-        </div>
   
       </header>
 
@@ -1140,23 +854,15 @@ document.addEventListener('DOMContentLoaded', function() {
      <section class="lqd-section banner pt-20 px-75" id="banner">
 
   <!-- 🔥 Background Video Only -->
-<!-- <video class="banner-video-bg" id="homeVideo" autoplay muted loop playsinline preload="none"> 
-     <source src="https://res.cloudinary.com/djfnld6m7/video/upload/v1773058664/showreel_xjymhm.mp4" type="video/mp4" />
-  </video> -->
-
-  <!-- <video class="banner-video-bg" id="homeVideo" autoplay muted loop playsinline preload="metadata"
-  poster="https://res.cloudinary.com/djfnld6m7/video/upload/so_0,f_jpg,q_auto,w_1280/v1773058664/showreel_xjymhm.jpg">
-  <source src="https://res.cloudinary.com/djfnld6m7/video/upload/f_auto,q_auto:eco,w_1280/v1773058664/showreel_xjymhm.mp4" type="video/mp4">
-</video> -->
-
-<video class="banner-video-bg" id="homeVideo" autoplay muted loop playsinline preload="auto"
-  poster="https://res.cloudinary.com/djfnld6m7/video/upload/so_0,f_jpg,q_auto,w_1280/v1773058664/showreel_xjymhm.jpg">
-  <source src="https://res.cloudinary.com/djfnld6m7/video/upload/f_auto,vc_auto,q_auto:eco,w_1280,br_1500k/v1773058664/showreel_xjymhm.mp4" type="video/mp4" />
-</video>
+<!-- The poster paints immediately; the (large) video is attached after page load by the script at the bottom -->
+<video class="banner-video-bg" id="homeVideo" autoplay muted loop playsinline preload="none"
+  poster="https://res.cloudinary.com/djfnld6m7/video/upload/so_2,f_auto,q_auto,w_1280/v1773058664/showreel_xjymhm.jpg"
+  data-src="https://res.cloudinary.com/djfnld6m7/video/upload/f_auto,vc_auto,q_auto:eco,w_1280,br_1500k/v1773058664/showreel_xjymhm.mp4"
+  data-src-mobile="https://res.cloudinary.com/djfnld6m7/video/upload/f_auto,vc_auto,q_auto:eco,w_640/v1773058664/showreel_xjymhm.mp4"></video>
 
   
 
-   <div class="speaker-control" id="speakerControl">
+   <div class="speaker-control" id="speakerControl" role="button" tabindex="0" aria-label="Toggle video sound">
       <i class="fas fa-volume-mute"></i>
       <span class="tooltip">Click to unmute</span>
     </div>
@@ -1265,20 +971,20 @@ document.addEventListener('DOMContentLoaded', function() {
               	<div class="container">
 								<div class="row">
 									<div class="col col-12 mb-220 for_desktop">
-                    <h4 style="color: #c0c0c0;" class="text-white mb-30">WHO WE ARE</h4 style="color: #999999;">
+                    <h4 style="color: #c0c0c0;" class="text-white mb-30">WHO WE ARE</h4>
 									
 										<h3 class="lqd-text-reveal-el mb-40 text-74 font-semibold leading-0/9em -tracking-3 text-white" data-split-text="true" data-split-options='{"type": "words, chars"}' data-parallax="true" data-parallax-options='{"parallaxTargets": ".lqd-chars, figure", "start": "top bottom", "end": "center 75%", "scrub" : 3}' data-parallax-from='{"opacity" :0.2}' data-parallax-to='{"opacity" :1, "stagger": {"from": "start", "each" : 1}}'>
 											<p class="lqd-adv-txt-item moving-txt">
 												<span>SilverTreee was founded with a simple mission - to fuel your growth through experiences that matter. Born during the pause of a global pandemic, we emerged as a team of seasoned professionals with over a decade of expertise in crafting brand stories that connect.</span>
 												<span class="vertical-align-top mx-5 lqd-adv-txt-fig relative inline-flex">
-													<img id="link" loading="lazy" class="h-auto max-w-full border-none rounded-0" width="50" height="50" src="./assets/images/link.png" alt="shape">
+													<img id="link" loading="lazy" class="h-auto max-w-full border-none rounded-0" width="50" height="50" src="./assets/images/link.webp" alt="shape">
 												</span>
 											</p>
 
 											<p class="lqd-adv-txt-item moving-txt">
 												<span>We are a 360° experiential marketing agency, offering end-to-end solutions for events. From virtual meets and product launches to trade shows and award nights, we blend strategy, creativity, and flawless execution to deliver immersive brand experiences.</span>
 												<span class="vertical-align-top mx-5 lqd-adv-txt-fig relative inline-flex">
-													<img id="creative-brain" loading="lazy" class="h-auto max-w-full border-none rounded-0" width="50" height="50" src="./assets/images/creative-brain.png" alt="shape">
+													<img id="creative-brain" loading="lazy" class="h-auto max-w-full border-none rounded-0" width="50" height="50" src="./assets/images/creative-brain.webp" alt="shape">
 												</span>
 											</p>
 
@@ -1346,7 +1052,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                 <div style="justify-content: center;"
                       class="flex flex-wrap "
                       data-custom-animations="true"
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2
                         class="text-94 font-medium -tracking-1 mr-0/25em mb-0 sm:text-60 deliver-formob result text-dark section-heading" 
@@ -1391,7 +1097,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Conference audience"
                                 class=""
                                  src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595961/showcase_event_dvhapa.webp"
                               />
@@ -1403,7 +1109,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Exhibition floor"
                                 class=""
                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595959/showcase_exhibitions_o5lbf0.webp"
                               />
@@ -1416,7 +1122,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Gala dinner table setting"
                                 class=""
                                       src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595971/showcase_gala_vuahet.webp"
                               />
@@ -1429,7 +1135,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="MICE seminar"
                                 class=""
                                  src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595962/showcase_mice_pv03tx.webp"
                               />
@@ -1442,7 +1148,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Product launch event"
                                 class=""
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595961/showcase_product_launch_fl1bke.webp"
                               />
@@ -1457,7 +1163,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Design and AV control desk"
                                 class=""
                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595961/showcase_design_av_knifno.webp"
                               />
@@ -1469,7 +1175,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="1200" height="1440" alt="Artists performing on stage"
                                 class=""
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_1200/v1772595960/showcase_artist_management_rzpw6i.webp"
                               />
@@ -1488,7 +1194,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             class="lqd-section-flow-item lqd-overlay flex overflow-hidden"
                           >
                             <div class="lqd-section-flow-item-inner h-vh-100">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Virtual and hybrid event"
                                 class=""
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595960/showcase_virtual_agmhmf.webp"
                               />
@@ -1506,7 +1212,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Conference audience"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595961/showcase_event_dvhapa.webp"
                               />
                             </div>
@@ -1530,7 +1236,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center" style="background-color: white;">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Exhibition floor"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595959/showcase_exhibitions_o5lbf0.webp"
                               />
                             </div>
@@ -1554,7 +1260,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Gala dinner table setting"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595971/showcase_gala_vuahet.webp"
                               />
                             </div>
@@ -1579,7 +1285,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center" style="background-color: white;">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="MICE seminar"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595962/showcase_mice_pv03tx.webp"
                               />
                             </div>
@@ -1604,7 +1310,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center" >
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Product launch event"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595961/showcase_product_launch_fl1bke.webp"
                               />
                             </div>
@@ -1628,7 +1334,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center" style="background-color: white;">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Design and AV control desk"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595961/showcase_design_av_knifno.webp"
                               />
                             </div>
@@ -1654,7 +1360,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="1200" height="1440" alt="Artists performing on stage"
                                                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_1200/v1772595960/showcase_artist_management_rzpw6i.webp"
 
                               />
@@ -1683,7 +1389,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="lqd-section-flow-item flex items-center" style="background-color: white;">
                           <div class="lqd-section-flow-item-inner">
                             <div class="lqd-section-flow-content-mobile mb-10">
-                              <img loading="lazy"
+                              <img loading="lazy" width="700" height="840" alt="Virtual and hybrid event"
                                 src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595960/showcase_virtual_agmhmf.webp"
                               />
                             </div> 
@@ -1715,7 +1421,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <div style="justify-content: center;"
                       class="flex flex-wrap mb-50 video_section_div"
                       data-custom-animations="true"
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2
                         class="text-94 font-medium -tracking-1 mr-0/25em mb-0 sm:text-60 deliver-formob text-white section-heading" 
@@ -1738,129 +1444,120 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="swiper">
       <div class="swiper-wrapper"> 
         <!-- 9 video thumbnails with actual YouTube video IDs -->
-        <!-- <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/0M1zPbZ3Lec">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597423/colgate_ycmad_2024_ieygop.webp" alt="Video Thumbnail">
-            <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
-            </div>
-  
-          </div>
-        </div> -->
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/KqLwBvvG664">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597427/colle_multi_city_launch_jklzig.webp" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/KqLwBvvG664" role="button" tabindex="0" aria-label="Play video: Cello Sales Conference and Multi City Launches">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597427/colle_multi_city_launch_jklzig.webp" alt="Cello Sales Conference and Multi City Launches">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
    
           </div>
         </div>
 
             <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/xR96S_8ebu0">
-            <img loading="lazy" src="./assets/images/Royal_Canin_Kick_off_2023.jpeg" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/xR96S_8ebu0" role="button" tabindex="0" aria-label="Play video: Royal Canin Kick Off 2023">
+            <img loading="lazy" src="./assets/images/Royal_Canin_Kick_off_2023.webp" alt="Royal Canin Kick Off 2023">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
    
           </div>
         </div>
 
                    <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/2CdJkPC-bLg">
-            <img loading="lazy" src="./assets/images/PPGAP_Refinish_2024.jpeg" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/2CdJkPC-bLg" role="button" tabindex="0" aria-label="Play video: PPG Asian Paints Refinish 2024">
+            <img loading="lazy" src="./assets/images/PPGAP_Refinish_2024.webp" alt="PPG Asian Paints Refinish 2024">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
           </div>
         </div>
 
                            <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/0M1zPbZ3Lec">
-            <img loading="lazy" src="./assets/images/Colgate_YCMAD_2024.jpeg" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/0M1zPbZ3Lec" role="button" tabindex="0" aria-label="Play video: Colgate YCMAD 2024">
+            <img loading="lazy" src="./assets/images/Colgate_YCMAD_2024.webp" alt="Colgate YCMAD 2024">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
           </div>
         </div>
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/Pu2HOd19OOM">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597370/glenmark_asia_award_2022_pcudo4.webp" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/Pu2HOd19OOM" role="button" tabindex="0" aria-label="Play video: Glenmark Asia Star Awards">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597370/glenmark_asia_award_2022_pcudo4.webp" alt="Glenmark Asia Star Awards">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
-            </div>
-
-          </div>
-        </div>
-        
-        <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/SzfFLE3w6SM">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597365/mars_MTD_2025_udgwte.webp" alt="Video Thumbnail">
-            <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
 
           </div>
         </div>
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/_mEAD4ixej4">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597375/pandg_gulf_ogsm_e1lca0.webp" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/SzfFLE3w6SM" role="button" tabindex="0" aria-label="Play video: Mars MTD 2025">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597365/mars_MTD_2025_udgwte.webp" alt="Mars MTD 2025">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
+            </div>
+
+          </div>
+        </div>
+        
+        <div class="swiper-slide">
+          <div class="video-card" data-video="https://www.youtube.com/embed/_mEAD4ixej4" role="button" tabindex="0" aria-label="Play video: P&amp;G Gulf OGSM">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597375/pandg_gulf_ogsm_e1lca0.webp" alt="P&amp;G Gulf OGSM">
+            <div class="play-overlay">
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
     
           </div>
         </div>
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/FhL_XjU94Tg">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597379/pentaloons_euphoria_2023_ji8qgw.webp" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/FhL_XjU94Tg" role="button" tabindex="0" aria-label="Play video: Pantaloons Euphoria 2023">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597379/pentaloons_euphoria_2023_ji8qgw.webp" alt="Pantaloons Euphoria 2023">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
 
           </div>
         </div>
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/fMhrwujbixM">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597395/pidilite_PLUB_hero_awards_yu60q8.webp" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/fMhrwujbixM" role="button" tabindex="0" aria-label="Play video: Pidilite Partner Applicators Trip">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597395/pidilite_PLUB_hero_awards_yu60q8.webp" alt="Pidilite Partner Applicators Trip">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
 
           </div>
         </div>
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/2CdJkPC-bLg">
-            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597398/ppgap_conference_2024_ve3sik.webp" alt="Video Thumbnail">
+          <div class="video-card" data-video="https://www.youtube.com/embed/2CdJkPC-bLg" role="button" tabindex="0" aria-label="Play video: PPG Asian Paints Refinish 2024">
+            <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597398/ppgap_conference_2024_ve3sik.webp" alt="PPG Asian Paints Refinish 2024">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt=""></div>
             </div>
 
           </div>
         </div>
         
         <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/06X-eL2A0hQ">
+          <div class="video-card" data-video="https://www.youtube.com/embed/06X-eL2A0hQ" role="button" tabindex="0" aria-label="Play video: Royal Canin Kick Off 2025">
             <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597404/royal_canin_kick_off_2025_tm2nmv.webp">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt="Royal Canin Kick Off 2025"></div>
             </div>
 
           </div>
         </div>
 
          <div class="swiper-slide">
-          <div class="video-card" data-video="https://www.youtube.com/embed/CR_NKs-uiRo">
+          <div class="video-card" data-video="https://www.youtube.com/embed/CR_NKs-uiRo" role="button" tabindex="0" aria-label="Play video: Sika Day">
             <img loading="lazy" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772597409/sika_day_cg4ksn.webp">
             <div class="play-overlay">
-              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.png" alt=""></div>
+              <div class="play-icon"><img style="width: 3rem;" src="./assets/images/round-play-button.webp" alt="Sika Day"></div>
             </div>
 
           </div>
@@ -1869,19 +1566,11 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
 
       <!-- Pagination + Navigation -->
-      <div class="swiper-pagination"></div>
       <div class="swiper-button-prev"></div>
       <div class="swiper-button-next"></div>
     </div>
   </section>
 
-  <!-- Popup Modal -->
-  <div class="modal-overlay" id="videoModal">
-    <div class="modal-content">
-      <span class="close-btn" id="closeModal">×</span>
-      <iframe id="videoFrame" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-  </div>
              <!-- End Text Box -->
 
             <!-- Start Case Studies -->
@@ -1892,7 +1581,7 @@ document.addEventListener('DOMContentLoaded', function() {
       <div class="col col-12 module-col mob-padding topandbottom">
         <div class="flex flex-wrap" style="justify-content: center;"
           data-custom-animations="true"
-          data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'>
+          data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'>
           <h2 class="text-94 pb-50 font-medium -tracking-1 mr-0/25em sm:text-60 deliver-formob result text-dark section-heading mob-padding bottom-pad">
             RESULTS
           </h2>
@@ -1915,8 +1604,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <!-- <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="./assets/images/ppg_automotive_sales_conf/1.webp" alt="Cello Markie Booth" /> -->
-                   <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562396/8_it5yau.webp" alt="Cello Markie Booth" />
+                   <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562396/8_it5yau.webp" alt="PPG Asian Paints Automotive Sales Conference - 2023, 2024, 2025" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -1927,7 +1615,7 @@ document.addEventListener('DOMContentLoaded', function() {
               PPG Asian Paints Automotive Sales Conference - 2023, 2024, 2025
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: PPG Asian Paints Automotive Sales Conference - 2023, 2024, 2025"
             data-event="ppg-asian-paint"
             data-title="PPG Asian Paints Automotive Sales Conference - 2023, 2024, 2025">
           </a>
@@ -1941,7 +1629,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562322/2_rebmsd.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562322/2_rebmsd.webp" alt="PPG Asian Paints Industrial Sales Conference - 2023, 2024" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -1952,7 +1640,7 @@ document.addEventListener('DOMContentLoaded', function() {
        PPG Asian Paints Industrial Sales Conference - 2023, 2024
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: PPG Asian Paints Industrial Sales Conference - 2023, 2024"
             data-event="ppg-asian-paint-industrial"
             data-title="PPG Asian Paints Industrial Sales Conference - 2023, 2024">
           </a>
@@ -1966,7 +1654,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562333/3_amwqyo.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562333/3_amwqyo.webp" alt="PPG Asian Paints Refinish Sales Conference - 2023, 2024" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -1977,7 +1665,7 @@ document.addEventListener('DOMContentLoaded', function() {
              PPG Asian Paints Refinish Sales Conference - 2023, 2024
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: PPG Asian Paints Refinish Sales Conference - 2023, 2024"
             data-event="ppg-asian-paint-refinish"
             data-title="PPG Asian Paints Refinish Sales Conference - 2023, 2024">
           </a>
@@ -1991,7 +1679,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562482/9_npsqpp.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562482/9_npsqpp.webp" alt="Royal Canin Kick Off Meet - 2023, 2024, 2025" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2002,7 +1690,7 @@ document.addEventListener('DOMContentLoaded', function() {
        Royal Canin Kick Off Meet - 2023, 2024, 2025
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Royal Canin Kick Off Meet - 2023, 2024, 2025"
             data-event="royal-canin-kickoff"
             data-title="Royal Canin Kick Off Meet - 2023, 2024, 2025">
           </a>
@@ -2015,7 +1703,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562633/1_xbw381.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562633/1_xbw381.webp" alt="Sika Sales Conference" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2026,7 +1714,7 @@ document.addEventListener('DOMContentLoaded', function() {
         Sika Sales Conference
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Sika Sales Conference"
             data-event="sika-sales"
             data-title="Sika Sales Conference">
           </a>
@@ -2040,7 +1728,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561989/2_jmlhki.webp" alt="AGFA IRIA Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561989/2_jmlhki.webp" alt="Colgate YCMAD" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2051,7 +1739,7 @@ document.addEventListener('DOMContentLoaded', function() {
              Colgate YCMAD
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Colgate YCMAD"
             data-event="colgate-ycmad"
             data-title="Colgate YCMAD">
           </a>
@@ -2064,7 +1752,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562233/2_dhd9w2.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562233/2_dhd9w2.webp" alt="Mars MTD" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2075,7 +1763,7 @@ document.addEventListener('DOMContentLoaded', function() {
        Mars MTD
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Mars MTD"
             data-event="mars-mtd"
             data-title="Mars MTD">
           </a>
@@ -2088,7 +1776,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562521/7_sruk0p.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562521/7_sruk0p.webp" alt="Royal Canin Pet Fed" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2099,7 +1787,7 @@ document.addEventListener('DOMContentLoaded', function() {
         Royal Canin Pet Fed
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Royal Canin Pet Fed"
             data-event="royal-canin-pet"
             data-title="Royal Canin Pet Fed">
           </a>
@@ -2113,7 +1801,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562601/3_c2cryp.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562601/3_c2cryp.webp" alt="Sika World of Concrete" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2124,7 +1812,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Sika World of Concrete
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Sika World of Concrete"
             data-event="sika-concrete"
             data-title="Sika World of Concrete">
           </a>
@@ -2137,7 +1825,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561847/2_pjuzzb.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561847/2_pjuzzb.webp" alt="Bic Cello Product Launches" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2148,7 +1836,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Bic Cello Product Launches
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Bic Cello Product Launches"
             data-event="bic-cello"
             data-title="Bic Cello Product Launches">
           </a>
@@ -2161,7 +1849,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561722/10_c6qmnp.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561722/10_c6qmnp.webp" alt="Bic Cello Stalls" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2172,7 +1860,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Bic Cello Stalls
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Bic Cello Stalls"
             data-event="bic-cello-stalls"
             data-title="Bic Cello Stalls">
           </a>
@@ -2185,7 +1873,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562163/2_ike8fu.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562163/2_ike8fu.webp" alt="Glenmark WCD Stall" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2196,7 +1884,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Glenmark WCD Stall
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Glenmark WCD Stall"
             data-event="glenmark-wcd"
             data-title="Glenmark WCD Stall">
           </a>
@@ -2209,7 +1897,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562153/6_a3kkkd.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562153/6_a3kkkd.webp" alt="Glenmark Asia Awards Thailand" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2220,7 +1908,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Glenmark Asia Awards Thailand
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Glenmark Asia Awards Thailand"
             data-event="glenmark-aisia"
             data-title="Glenmark Asia Awards Thailand">
           </a>
@@ -2233,7 +1921,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562079/4_akfen4.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562079/4_akfen4.webp" alt="Glenmark APAC Sumit" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2244,7 +1932,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Glenmark APAC Summit - Malaysia
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Glenmark APAC Sumit"
             data-event="glenmark-apac-summit"
             data-title="Glenmark APAC Sumit">
           </a>
@@ -2258,7 +1946,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561897/3_g88aj8.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772561897/3_g88aj8.webp" alt="Colgate Meet and Greet with Mouni Roy" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2269,7 +1957,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Colgate Meet
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Colgate Meet and Greet with Mouni Roy"
             data-event="colgate-meet"
             data-title="Colgate Meet and Greet with Mouni Roy">
           </a>
@@ -2282,7 +1970,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562057/4_fmzys8.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562057/4_fmzys8.webp" alt="Crompton Supplier Chain Meet" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2293,7 +1981,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Crompton Supplier Chain Meet
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Crompton Supplier Chain Meet"
             data-event="Crompton-supplier"
             data-title="Crompton Supplier Chain Meet">
           </a>
@@ -2306,7 +1994,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562848/5_gngcs2.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562848/5_gngcs2.webp" alt="Trump Sales Conference" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2317,7 +2005,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Triumph Sales Conference
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Trump Sales Conference"
             data-event="trump-sales"
             data-title="Trump Sales Conference">
           </a>
@@ -2330,7 +2018,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562277/3_jfmysk.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562277/3_jfmysk.webp" alt="PLUB Applicator Meet" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2341,7 +2029,7 @@ document.addEventListener('DOMContentLoaded', function() {
          PLUB Applicator Meet
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: PLUB Applicator Meet"
             data-event="plub-applicator"
             data-title="PLUB Applicator Meet">
           </a>
@@ -2354,7 +2042,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562664/1_ot6nti.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562664/1_ot6nti.webp" alt="Tenax Dealer trip - 2024, 2024, 2025" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2365,7 +2053,7 @@ document.addEventListener('DOMContentLoaded', function() {
          Tenax Dealer trip - 2024, 2024, 2025
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Tenax Dealer trip - 2024, 2024, 2025"
             data-event="tenax-dealer"
             data-title="Tenax Dealer trip - 2024, 2024, 2025">
           </a>
@@ -2378,7 +2066,7 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-pf-item-inner rounded-inherit">
           <div class="lqd-pf-img mb-1em relative rounded-6 overflow-hidden">
             <figure class="w-full">
-              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562685/4_fnks9v.webp" alt="Cello Markie Booth" />
+              <img loading="lazy" style="width: 100%; height: 230px; object-fit: cover;" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562685/4_fnks9v.webp" alt="Thailand Contractor Meet Pidilite" />
             </figure>
             <span class="lqd-pf-overlay-bg lqd-overlay flex items-center justify-center">
               <i class="lqd-icn-ess icon-md-arrow-forward"></i>
@@ -2389,7 +2077,7 @@ document.addEventListener('DOMContentLoaded', function() {
         Pidilite Contractor Meet - Thailand   
             </h2>
           </div>
-          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger"
+          <a href="#" class="lqd-overlay flex lqd-pf-overlay-link lqd-cc-icon-trigger event-gallery-trigger" aria-label="View gallery: Thailand Contractor Meet Pidilite"
             data-event="thailand-contractor"
             data-title="Thailand Contractor Meet Pidilite">
           </a>
@@ -2411,56 +2099,6 @@ document.addEventListener('DOMContentLoaded', function() {
   </div>
 </section>
 
-<!-- Image Gallery Modal -->
-<div id="eventGalleryModal" class="hidden">
-  <div style="position: relative; width: 100%; max-width: 1300px; margin: 0 auto; padding: 20px;">
-    
-    <!-- Close Button -->
-    <button id="closeGallery" type="button" style="position: absolute; top: -40px; right: 20px; background: none; border: none; cursor: pointer; z-index: 100;">
-      <svg style="width: 32px; height: 32px; color: white;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-      </svg>
-    </button>
-
-    <!-- Modal Content -->
-    <div style=" border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
-    
-
-      <!-- Gallery Container -->
-      <div style="padding: 0;">
-        
-        <!-- Main Image Container - THIS IS THE KEY FIX -->
-        <div style="position: relative;">
-          
-          <!-- Main Image -->
-          <img loading="lazy" id="mainGalleryImage" src="" alt="" style="width: 100%; height: 450px; object-fit: contain; display: block;">
-          
-          <!-- Previous Button - FIXED positioning -->
-          <button id="prevBtn" type="button" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.7); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10;">
-            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
-            </svg>
-          </button>
-          
-          <!-- Next Button - FIXED positioning -->
-          <button id="nextBtn" type="button" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.7); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10;">
-            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
-            </svg>
-          </button>
-          
-        </div>
-
-        <!-- Thumbnails -->
-        <div id="galleryThumbnails" style="display: flex; gap: 10px; padding: 15px; overflow-x: auto; ">
-          <!-- Thumbnails will be dynamically generated here -->
-        </div>
-        
-      </div>
-    </div>
-  </div>
-</div>
-
             <!-- Start Testimonials -->
 
 
@@ -2476,7 +2114,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div
                       class="flex flex-wrap " style="justify-content: center;"
                       data-custom-animations="true"
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2 style="color: white !important;"
                         class="text-94 font-medium text-white -tracking-1 mr-0/25em  sm:text-60 deliver-formob result text-silver section-heading" 
@@ -2735,7 +2373,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                 width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785018/5_pzybey.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785018/5_pzybey.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2753,7 +2391,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                            width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785017/4_emhgpq.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785017/4_emhgpq.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2771,7 +2409,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                            width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785016/3_zrwn3q.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785016/3_zrwn3q.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2789,7 +2427,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                  width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785004/2_rvfwww.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785004/2_rvfwww.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2807,7 +2445,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                               width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785003/1_g0ov7q.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785003/1_g0ov7q.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2825,7 +2463,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img  loading="lazy"
                            width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785002/12_ok8b48.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785002/12_ok8b48.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2844,7 +2482,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                           width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785001/11_occvrq.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785001/11_occvrq.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2863,7 +2501,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                 width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772785000/10_noqlja.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772785000/10_noqlja.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2882,7 +2520,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                 width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772784999/9_wdm20t.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772784999/9_wdm20t.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2901,7 +2539,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                 width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772784999/7_jdvp0s.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772784999/7_jdvp0s.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2920,7 +2558,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                 width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772784998/8_ogrsqd.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772784998/8_ogrsqd.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2939,7 +2577,7 @@ document.addEventListener('DOMContentLoaded', function() {
                               <img loading="lazy"
                                 width="200"
                                 height="200"
-                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772784998/6_exjsvd.webp"
+                                src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_400/v1772784998/6_exjsvd.webp"
                                 alt="clients"
                               />
                             </div>
@@ -2970,7 +2608,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div
                       class="flex flex-wrap mob-padding" style="justify-content: center;"
                       data-custom-animations="true"  
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2
                         class="text-94 font-medium -tracking-1 mr-0/25em  sm:text-60 deliver-formob result text-dark section-heading minds-heading" 
@@ -3002,7 +2640,7 @@ document.addEventListener('DOMContentLoaded', function() {
 												<div class="lqd-fb-content-wrap lqd-overlay will-change-transform transform-style-3d backface-hidden" data-stacking-factor="0.5">
 													<div class="lqd-fb-img lqd-overlay rounded-4 overflow-hidden">
 														<figure class="w-full h-full" data-responsive-bg="true">
-															<img loading="lazy" class="h-full object-cover visibility-hidden" width="720" height="813" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595928/1_ejf593.webp" alt="case studies">
+															<img loading="lazy" class="h-full object-cover visibility-hidden" width="720" height="813" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595928/1_ejf593.webp" alt="Varun Das">
 														</figure>
 														<div class="lqd-fb-bg lqd-overlay"></div>
 														<div class="lqd-fb-hover-overlay lqd-overlay"></div>
@@ -3029,7 +2667,7 @@ document.addEventListener('DOMContentLoaded', function() {
 												<div class="lqd-fb-content-wrap lqd-overlay will-change-transform transform-style-3d backface-hidden" data-stacking-factor="0.5">
 													<div class="lqd-fb-img lqd-overlay rounded-4 overflow-hidden">
 														<figure class="w-full h-full" data-responsive-bg="true">
-	<img loading="lazy" class="h-full object-cover visibility-hidden" width="720" height="813" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595928/2_dh3zhw.webp" alt="case studies">		
+	<img loading="lazy" class="h-full object-cover visibility-hidden" width="720" height="813" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595928/2_dh3zhw.webp" alt="Vepreeth D’Souza">		
     				<div class="lqd-fb-bg lqd-overlay"></div>
 														<div class="lqd-fb-hover-overlay lqd-overlay"></div>
 													</div>
@@ -3057,7 +2695,7 @@ document.addEventListener('DOMContentLoaded', function() {
 												<div class="lqd-fb-content-wrap lqd-overlay will-change-transform transform-style-3d backface-hidden" data-stacking-factor="0.5">
 													<div class="lqd-fb-img lqd-overlay rounded-4 overflow-hidden">
 														<figure class="w-full h-full" data-responsive-bg="true">
-	<img loading="lazy" class="h-full object-cover visibility-hidden" width="720" height="813" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595927/3_cc8oj7.webp" alt="case studies">			
+	<img loading="lazy" class="h-full object-cover visibility-hidden" width="720" height="813" src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772595927/3_cc8oj7.webp" alt="Manoj Singh">			
 										</figure>
 														<div class="lqd-fb-bg lqd-overlay"></div>
 														<div class="lqd-fb-hover-overlay lqd-overlay"></div>
@@ -3104,7 +2742,7 @@ document.addEventListener('DOMContentLoaded', function() {
                    <div
                       class="flex flex-wrap"
                       data-custom-animations="true"
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2
                         class="text-94 font-medium -tracking-1 mr-0/25em  sm:text-60 deliver-formob result text-dark section-heading" 
@@ -3174,8 +2812,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772596442/1_h83uvw.webp"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596442/1_h83uvw.webp"
+                                      alt="Mukta Makhija"
                                     />
                                   </figure>
                                 </div>
@@ -3198,8 +2836,6 @@ document.addEventListener('DOMContentLoaded', function() {
                                 <span  class="btn-txt team-intro"
                                   >An expert communicator with a knack for turning conversations into collaborations.
                                 </span>
-                               
-                              </a>
                         
                             </div>
                           </div>
@@ -3227,8 +2863,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772596409/2_wmmgqf.webp"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596409/2_wmmgqf.webp"
+                                      alt="Shruti Singh"
                                     />
                                   </figure>
                                 </div>
@@ -3249,8 +2885,6 @@ document.addEventListener('DOMContentLoaded', function() {
                                  <span  class="btn-txt team-intro"
                                   >The reliable bridge between clients and creativity-trusted by both sides, every time.
                                 </span>
-                               
-                              </a>
                           
                             </div>
                           </div>
@@ -3280,8 +2914,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772596412/3_whagdi.webp"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596412/3_whagdi.webp"
+                                      alt="Ankita Maurya"
                                     />
                                   </figure>
                                 </div>
@@ -3298,15 +2932,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Detail-oriented and composed, even when the timelines aren't.
                                 </span>
                                
-                              </a>
+                              </div>
                           
                             </div>
                           </div>
@@ -3334,8 +2965,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto/v1772784368/4.jpg_rhiyos.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772784368/4.jpg_rhiyos.jpg"
+                                      alt="Mihir Vyas"
                                     />
                                   </figure>
                                 </div>
@@ -3353,15 +2984,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Always prepared, always present making every execution seamless behind the scenes.
                                 </span>
                                
-                              </a>
+                              </div>
                         
                             </div>
                           </div>
@@ -3389,8 +3017,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/v1780046536/1.jpg_1_msxphz.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1780046536/1.jpg_1_msxphz.jpg"
+                                      alt="Parth Panchal"
                                     />
                                   </figure>
                                 </div>
@@ -3408,15 +3036,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >From the first design to the final execution, he plays a key role in shaping event experiences that reflect the client's vision while creating unforgettable moments for attendees.
                                 </span>
                                
-                              </a>
+                              </div>
                         
                             </div>
                           </div>
@@ -3445,8 +3070,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772596420/6_ao6oby.png"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596420/6_ao6oby.png"
+                                      alt="Ankita Ajmera"
                                     />
                                   </figure>
                                 </div>
@@ -3463,15 +3088,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Well-travelled in both miles and management ensuring smooth journeys from start to finish.
                                 </span>
                                
-                              </a>
+                              </div>
                           
                             </div>
                           </div>
@@ -3501,8 +3123,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772596439/sup_olwvgl.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596439/sup_olwvgl.jpg"
+                                      alt="Supriya D'cunha"
                                     />
                                   </figure>
                                 </div>
@@ -3519,15 +3141,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Designs with purpose, delivering aesthetic precision with every pixel.
                                 </span>
                                
-                              </a>
+                              </div>
                            
                             </div>
                           </div>
@@ -3557,8 +3176,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772769656/3.jpg_b9ugsh.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772769656/3.jpg_b9ugsh.jpg"
+                                      alt="Sujit Yadav"
                                     />
                                   </figure>
                                 </div>
@@ -3575,15 +3194,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Managing the madness so the magic of the event shines through.
                                 </span>
                                
-                              </a>
+                              </div>
                            
                             </div>
                           </div>
@@ -3613,8 +3229,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772596431/12_iatchu.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596431/12_iatchu.jpg"
+                                      alt="Kaustubh Ajrekar"
                                     />
                                   </figure>
                                 </div>
@@ -3632,20 +3248,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Fueled by passion and ideas-where creativity meets consistency.
                                 </span>
                                
-                              </a>
-                              <a
-                                href="./assets/images/demo/start-hub-8/services/services-1.jpg"
-                                class="block lqd-overlay flex z-3 fresco"
-                                data-fresco-group="true"
-                              ></a>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -3674,8 +3282,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/v1772596436/shirish_u7rivn.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1772596436/shirish_u7rivn.jpg"
+                                      alt="Shirish Joshi"
                                     />
                                   </figure>
                                 </div>
@@ -3693,20 +3301,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Known for his precision and professionalism in managing office finances.
                                 </span>
                                
-                              </a>
-                              <a
-                                href="./assets/images/demo/start-hub-8/services/services-1.jpg"
-                                class="block lqd-overlay flex z-3 fresco"
-                                data-fresco-group="true"
-                              ></a>
+                              </div>
                             </div>
 
                           </div>
@@ -3736,8 +3336,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/v1779984226/Falak_Alam_hktkwj.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1779984226/Falak_Alam_hktkwj.jpg"
+                                      alt="Falak Alam"
                                     />
                                   </figure>
                                 </div>
@@ -3755,20 +3355,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >A driven learner building strong business foundations while contributing fresh ideas and energy to the team.
                                 </span>
                                
-                              </a>
-                              <a
-                                href="./assets/images/demo/start-hub-8/services/services-1.jpg"
-                                class="block lqd-overlay flex z-3 fresco"
-                                data-fresco-group="true"
-                              ></a>
+                              </div>
                             </div>
 
                           </div>
@@ -3798,8 +3390,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/v1779984226/Yachna_Chudasma_ighunm.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1779984226/Yachna_Chudasma_ighunm.jpg"
+                                      alt="Yachna Chudasma"
                                     />
                                   </figure>
                                 </div>
@@ -3817,20 +3409,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Bridging ideas and execution to build strong relationships and deliver impactful brand experiences.
                                 </span>
                                
-                              </a>
-                              <a
-                                href="https://res.cloudinary.com/djfnld6m7/image/upload/v1779984226/Yachna_Chudasma_ighunm.jpg"
-                                class="block lqd-overlay flex z-3 fresco"
-                                data-fresco-group="true"
-                              ></a>
+                              </div>
                             </div>
 
                           </div>
@@ -3860,8 +3444,8 @@ document.addEventListener('DOMContentLoaded', function() {
                                       class="rounded-full"
                                       width="800"
                                       height="800"
-                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/v1779984226/Yash_Rawal_qay6od.jpg"
-                                      alt="services"
+                                      src="https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_460/v1779984226/Yash_Rawal_qay6od.jpg"
+                                      alt="Yash Rawal"
                                     />
                                   </figure>
                                 </div>
@@ -3879,20 +3463,12 @@ document.addEventListener('DOMContentLoaded', function() {
                                   class="w-full my-20 border-top border-black-20"
                                 ></span>
                               </div>
-                              <a
-                                href="#"
-                                class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black"
-                              >
+                              <div class="z-10 btn btn-icon-right btn-hover-reveal text-black before:bg-black">
                                  <span  class="btn-txt team-intro"
                                   >Turning complex plans into flawless reality with sharp execution, control, and an uncompromising eye for detail.
                                 </span>
                                
-                              </a>
-                              <a
-                                href="./assets/images/demo/start-hub-8/services/services-1.jpg"
-                                class="block lqd-overlay flex z-3 fresco"
-                                data-fresco-group="true"
-                              ></a>
+                              </div>
                             </div>
 
                           </div>
@@ -3918,7 +3494,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div
                       class="flex flex-wrap " style="justify-content: center;"
                       data-custom-animations="true"
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2 style="color: white !important;"
                         class="text-94 font-medium -tracking-1 mr-0/25em  sm:text-60 deliver-formob result section-heading" 
@@ -3971,7 +3547,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <ul style="text-decoration: none; list-style: none;padding-left: 0rem;">
                         <li style="color: white;">
                             <a style="font-size: 1rem; padding: 0.6rem 1.75rem;"
-                                href="javascript:void(0)" id="downloadCreds2"
+                                href="./assets/pdf/creds.pdf" download="Silvertreee-Creds.pdf" id="downloadCreds2"
                                 class="button btn text-14 font-bold uppercase leading-1em tracking-1 text-black border-2 rounded-100 whitespace-nowrap text-white border-white bg-white-0 mr-10">
                                 <i class="bi bi-download"></i> Creds
                             </a>
@@ -4209,7 +3785,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <span class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-lightbulb"></i> Design & AV</span>
 </span>
 <span class="txt-rotate-keyword">
-    <span class="for_mob" class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-bullhorn"></i> Product Launches</span>
+    <span class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-bullhorn"></i> Product Launches</span>
 </span>
 
 <!-- Improved alternatives -->
@@ -4217,7 +3793,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <span class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-microphone-alt"></i> Conferences</span>
 </span>
 <span class="txt-rotate-keyword">
-    <span class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-utensils"></i>Gala Dinner</span>
+    <span class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-utensils"></i> Gala Dinner</span>
 </span>
 <span class="txt-rotate-keyword">
     <span class="for_mob" style="font-size: 1.75rem;color: black;"><i class="fas fa-handshake"></i> MICE</span>
@@ -4242,7 +3818,7 @@ document.addEventListener('DOMContentLoaded', function() {
        <div
                       class="flex flex-wrap pb-30 no-padding" style="justify-content: center;"
                       data-custom-animations="true"
-                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 3000, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
+                      data-ca-options='{"animationTarget": "h2", "ease": "bounce.in", "direction": "random","duration": 900, "initValues":{ "opacity": 0 }, "animations":{ "opacity": 1 }}'
                     >
                       <h2
                         class="text-94 font-medium -tracking-1 mr-0/25em  sm:text-60 deliver-formob result text-dark section-heading" 
@@ -4271,8 +3847,11 @@ document.addEventListener('DOMContentLoaded', function() {
   <iframe width="100%"
   height="500"
   style="border:0"
+  title="Map showing Goregaon West, Mumbai"
   loading="lazy"
-  allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18688.67332206171!2d72.82608912670388!3d19.161710859454153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b65081d27f11%3A0xa3ddbac169463ee3!2sGoregaon%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1775365223735!5m2!1sen!2sin"  style="border:0;" allowfullscreen=""  referrerpolicy="no-referrer-when-downgrade"></iframe>
+  allowfullscreen
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d18688.67332206171!2d72.82608912670388!3d19.161710859454153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b65081d27f11%3A0xa3ddbac169463ee3!2sGoregaon%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1775365223735!5m2!1sen!2sin"
+  referrerpolicy="no-referrer-when-downgrade"></iframe>
 
 
 
@@ -4292,7 +3871,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="contact-method" data-aos="fade-in" data-aos-delay="350">
                   <div class="contact-icon">
                     <!-- <i class="bi bi-geo-alt"></i> -->
-                     <img loading="lazy" src="./assets/images/map.png" alt="">
+                     <img loading="lazy" src="./assets/images/map.webp" alt="">
                   </div>
                   <div class="contact-details">
                     <span class="method-label">Address</span>
@@ -4303,7 +3882,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
                 <div class="contact-method" data-aos="fade-in" data-aos-delay="400">
                   <div class="contact-icon">
-                     <img loading="lazy" src="./assets/images/gmail.png" alt="">
+                     <img loading="lazy" src="./assets/images/gmail.webp" alt="">
                   </div>
                   <div class="contact-details">
                     <span class="method-label">Email</span>
@@ -4314,7 +3893,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
                 <div class="contact-method" data-aos="fade-in" data-aos-delay="500">
                   <div class="contact-icon">
-                     <img loading="lazy" src="./assets/images/time.png" alt="">
+                     <img loading="lazy" src="./assets/images/time.webp" alt="">
                   </div>
                   <div class="contact-details">
                     <span class="method-label">Hours</span>
@@ -4326,11 +3905,11 @@ document.addEventListener('DOMContentLoaded', function() {
               <div class="connect-section" data-aos="fade-up" data-aos-delay="550">
                 <span class="connect-label">Connect with us</span>
                 <div class="social-links">
-                  <a target="_blank" href="https://www.linkedin.com/company/silvertreee-media-solutions-pvt-ltd/" class="social-link">
-                     <img src="./assets/images/linkedin.png" alt="">
+                  <a target="_blank" rel="noopener" href="https://www.linkedin.com/company/silvertreee-media-solutions-pvt-ltd/" class="social-link">
+                     <img loading="lazy" src="./assets/images/linkedin.webp" alt="LinkedIn">
                   </a>
-                  <a target="_blank" href="https://www.instagram.com/silvertreee.media.solutions/?hl=en" class="social-link">
-                     <img src="./assets/images/insta.png" alt="">
+                  <a target="_blank" rel="noopener" href="https://www.instagram.com/silvertreee.media.solutions/?hl=en" class="social-link">
+                     <img loading="lazy" src="./assets/images/insta.webp" alt="Instagram">
                   </a>
        
               
@@ -4432,7 +4011,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 >
                   <ul class="reset-ul link-15">
                     <li class="mb-20">
-                      <a class="text-white-70" href="#">
+                      <a class="text-white-70" href="#about">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4440,7 +4019,7 @@ document.addEventListener('DOMContentLoaded', function() {
                       </a>
                     </li>
                     <li class="mb-20">
-                      <a class="text-white-70" href="#">
+                      <a class="text-white-70" href="#our-services">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4448,7 +4027,7 @@ document.addEventListener('DOMContentLoaded', function() {
                       </a>
                     </li>
                     <li class="mb-20">
-                      <a class="text-white-70" href="#">
+                      <a class="text-white-70" href="#video_section">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4456,7 +4035,7 @@ document.addEventListener('DOMContentLoaded', function() {
                       </a>
                     </li>
                     <li class="mb-20">
-                      <a class="text-white-70" href="#">
+                      <a class="text-white-70" href="#our-work">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4464,7 +4043,7 @@ document.addEventListener('DOMContentLoaded', function() {
                       </a>
                     </li>
                     <li class="mb-20">
-                      <a class="text-white-70" href="#about">
+                      <a class="text-white-70" href="#test">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4473,7 +4052,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     </li>
 
                     <li class="mb-20">
-                      <a class="text-white-70" href="#about">
+                      <a class="text-white-70" href="#clientel">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4482,7 +4061,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     </li>
 
                     <li class="mb-20">
-                      <a class="text-white-70" href="#about">
+                      <a class="text-white-70" href="#features">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span>
@@ -4507,7 +4086,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 >
                   <ul class="reset-ul link-15">
                     <li class="mb-20">
-                      <a class="text-white-70" href="#">
+                      <a class="text-white-70" href="#about">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span
@@ -4515,29 +4094,29 @@ document.addEventListener('DOMContentLoaded', function() {
                       >
                     </li>
                     <li class="mb-20">
-                      <a class="text-white-70" href="#">
+                      <a class="text-white-70" href="#contact">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span
                         >Contact</a
                       >
                     </li>
-                    <li class="mb-20">
+                    <!-- Hidden until the Privacy Policy page exists: <li class="mb-20">
                       <a class="text-white-70" href="#">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span
                         >Privacy Policy</a
                       >
-                    </li>
-                    <li>
+                    </li> -->
+                    <!-- Hidden until the Careers page exists: <li>
                       <a class="text-white-70" href="#">
                         <span
                           class="link-icon inline-flex hide-if-empty left-icon icon-next-to-label"
                         ></span
                         >Careers</a
                       >
-                    </li>
+                    </li> -->
                   </ul>
                 </div>
               </div>
@@ -4623,7 +4202,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <a
     class="icon social-icon social-icon-instagram"
     href="https://www.instagram.com/silvertreee.media.solutions/?hl=en"
-    target="_blank"
+    target="_blank" rel="noopener"
   >
     <span class="sr-only">Instagram</span>
     <svg
@@ -4641,7 +4220,7 @@ document.addEventListener('DOMContentLoaded', function() {
   <a
     class="icon social-icon social-icon-linkedin"
     href="https://www.linkedin.com/company/silvertreee-media-solutions-pvt-ltd/"
-    target="_blank"
+    target="_blank" rel="noopener"
   >
     <span class="sr-only">LinkedIn</span>
     <svg
@@ -4695,7 +4274,6 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="lqd-modal-head"></div>
         <section
           class="lqd-modal-content link-black bg-center bg-cover bg-norepeat"
-          style="background-image: url(./assets/images/common/modal-bg.jpeg)"
         >
           <div class="container min-h-100vh flex items-center flex-wrap">
             <div class="w-55percent relative flex flex-col sm:w-full">
@@ -4731,7 +4309,7 @@ document.addEventListener('DOMContentLoaded', function() {
                       • Design & AV<br>
                       • Conferences<br>
                       • Exhibitions <br>
-                      •Awards/Gala Dinner<br>
+                      • Awards/Gala Dinner<br>
                       • MICE<br>
                       • Product Launches<br>
                       • Virtual/Hybrid
@@ -4752,10 +4330,8 @@ document.addEventListener('DOMContentLoaded', function() {
                     <p role="status" aria-live="polite" aria-atomic="true"></p>
                   </div>
               <form id="magic-form"
-  action="javascript:void(0);" 
   method="post"
   class="lqd-cf-form"
-  novalidate="novalidate"
   data-status="init"
 >
                     <div class="row -mr-15 -ml-15">
@@ -4766,11 +4342,13 @@ document.addEventListener('DOMContentLoaded', function() {
                               class="text-13 text-black border-black-20 bg-transparent"
                               type="text"
                               name="name"
+                              required maxlength="100" autocomplete="name" pattern=".*\S.*" title="Please fill in this field"
                               value=""
                               size="40"
                               aria-required="true"
                               aria-invalid="false"
                               placeholder="Your Full Name *"
+                              aria-label="Your full name"
                             />
                           </span>
                         </p>
@@ -4782,11 +4360,13 @@ document.addEventListener('DOMContentLoaded', function() {
                               class="text-13 text-black border-black-20 bg-transparent"
                               type="email"
                               name="email"
+                              required maxlength="150" autocomplete="email"
                               value=""
                               size="40"
                               aria-required="true"
                               aria-invalid="false"
                               placeholder="Email Address *"
+                              aria-label="Email address"
                             />
                           </span>
                         </p>
@@ -4798,11 +4378,13 @@ document.addEventListener('DOMContentLoaded', function() {
                               class="text-13 text-black border-black-20 bg-transparent"
                               type="text"
                               name="designation"
+                              required maxlength="120" autocomplete="organization-title" pattern=".*\S.*" title="Please fill in this field"
                               value=""
                               size="40"
                               aria-required="true"
                               aria-invalid="false"
                               placeholder="Your Designation / Role *"
+                              aria-label="Your designation or role"
                             />
                           </span>
                         </p>
@@ -4813,11 +4395,13 @@ document.addEventListener('DOMContentLoaded', function() {
                             <textarea
                               class="text-13 text-black border-black-20 bg-transparent"
                               name="message"
+                              required maxlength="3000"
                               cols="10"
                               rows="6"
                               aria-required="true"
                               aria-invalid="false"
                               placeholder="Tell us about your event vision, goals, and any special requirements *"
+                              aria-label="About your event"
                             ></textarea>
                           </span>
                         </p>
@@ -4828,6 +4412,7 @@ document.addEventListener('DOMContentLoaded', function() {
                           value="- Let's Create Magic Together"
                           class="lqd-cf-form-control text-16 uppercase font-medium lead-form-btn leading-1em tracking-1 font-bold bg-primary text-white rounded-100 border-none"
                         />
+                        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
                         <p class="mt-1/25em text-black">
                           - We typically respond within 2 business hours
                         </p>
@@ -4845,8 +4430,65 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
     <!-- Contact modal -->
 
-    <!-- Hub wordpress -->
-<a id="backToTop" title="Back to Top">
+  <!-- Popup Modal -->
+  <div class="modal-overlay" id="videoModal" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="modal-content">
+      <button type="button" class="close-btn" id="closeModal" aria-label="Close video">&times;</button>
+      <iframe id="videoFrame" title="Video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+<!-- Image Gallery Modal -->
+<div id="eventGalleryModal" class="hidden" role="dialog" aria-modal="true" aria-label="Event gallery">
+  <div style="position: relative; width: 100%; max-width: 1300px; margin: 0 auto; padding: 20px;">
+    
+    <!-- Close Button -->
+    <button id="closeGallery" type="button" aria-label="Close gallery" style="position: absolute; top: -40px; right: 20px; background: none; border: none; cursor: pointer; z-index: 100;">
+      <svg style="width: 32px; height: 32px; color: white;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+
+    <!-- Modal Content -->
+    <div style=" border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+    
+
+      <!-- Gallery Container -->
+      <div style="padding: 0;">
+        
+        <!-- Main Image Container - THIS IS THE KEY FIX -->
+        <div style="position: relative;">
+          
+          <!-- Main Image -->
+          <img id="mainGalleryImage" alt="" style="width: 100%; height: 450px; object-fit: contain; display: block;">
+          
+          <!-- Previous Button - FIXED positioning -->
+          <button id="prevBtn" type="button" aria-label="Previous image" style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.7); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10;">
+            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+            </svg>
+          </button>
+          
+          <!-- Next Button - FIXED positioning -->
+          <button id="nextBtn" type="button" aria-label="Next image" style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.7); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10;">
+            <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+            </svg>
+          </button>
+          
+        </div>
+
+        <!-- Thumbnails -->
+        <div id="galleryThumbnails" style="display: flex; gap: 10px; padding: 15px; overflow-x: auto; ">
+          <!-- Thumbnails will be dynamically generated here -->
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<a id="backToTop" title="Back to Top" role="button" tabindex="0" aria-label="Back to top">
   <!-- your SVG exactly as it is -->
   <svg width="24" height="24" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
     <path d="M12 4L12 20M12 4L6 10M12 4L18 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -4854,32 +4496,15 @@ document.addEventListener('DOMContentLoaded', function() {
 </a>
 
 
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/jquery.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/jquery-ui/jquery-ui.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/bootstrap/js/bootstrap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/fastdom/fastdom.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/fresco/js/fresco.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/lity/lity.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/gsap/minified/gsap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/gsap/utils/CustomEase.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/gsap/minified/ScrollTrigger.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/fontfaceobserver.js"></script>
-    
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/animated-blob/liquidAnimatedBlob.min.js"></script>
-		<script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/tinycolor-min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/gsap/utils/SplitText.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/flickity/flickity.pkgd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/matter/matter.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/throwable/liquidThrowable.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/isotope/isotope.pkgd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/isotope/packery-mode.pkgd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/section-flow/liquidSectionFlow.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/flickity/flickity-fade.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/body-clip/liquidBodyClip.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/gh/Akkilesh/my-cdn-files/vendors/particles.min.js"></script>
-    <script src="./assets/js/liquid-gdpr.min.js"></script>
+    <!-- jQuery, Bootstrap, GSAP, Flickity, Isotope, Swiper, EmailJS… built by tools/build.js -->
+    <script src="./assets/dist/vendor.min.js"></script>
     <script src="./assets/js/theme.min.js"></script>
-    <script src="./assets/js/liquid-ajax-contact-form.min.js"></script>
+    <script>
+      // Reveal the page as soon as it is ready instead of waiting for every image and video.
+      jQuery(function ($) { $('.lqd-preloader-wrap').liquidPreloader(); });
+      // Card and carousel heights depend on the fonts: re-measure once they are in.
+      document.fonts.ready.then(function () { window.dispatchEvent(new Event('resize')); });
+    </script>
 
 
     <!-- Start custom cursor -->
@@ -4889,11 +4514,11 @@ document.addEventListener('DOMContentLoaded', function() {
     >
       <div class="lqd-cc-solid-bg flex absolute lqd-overlay"></div>
       <div class="lqd-cc-solid-txt flex justify-center text-center relative">
-        <div class="lqd-cc-solid-txt-inner">Explide</div>
+        <div class="lqd-cc-solid-txt-inner">Explore</div>
       </div>
     </div>
     <div
-      class="lqd-cc--el lqd-cc-solid flex items-center justify-center rounded-full fixed pointer-events-none"
+      class="lqd-cc--el lqd-cc-solid lqd-cc-drag flex items-center justify-center rounded-full fixed pointer-events-none"
     >
       <div class="lqd-cc-solid-bg flex absolute lqd-overlay"></div>
       <div
@@ -5031,7 +4656,7 @@ document.addEventListener('DOMContentLoaded', function() {
     } else {
       backToTop.classList.remove("show");
     }
-  });
+  }, { passive: true });
 
   backToTop.addEventListener("click", () => {
     window.scrollTo({
@@ -5039,36 +4664,6 @@ document.addEventListener('DOMContentLoaded', function() {
       behavior: "smooth"
     });
   });
-</script>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  document.querySelectorAll("[data-dynamic-shape]").forEach(el => {
-    el.setAttribute("data-animate-mobile", "true");
-  });
-});
-</script>
-
-<script>
-// gsap.to(".lqd-promo-dynamic-shape path", {
-//   duration: 6,
-//   repeat: -1,
-//   yoyo: true,
-//   attr: { d: document.querySelector("[pathdata\\:id]").getAttribute("pathdata:id") },
-//   ease: "power1.inOut"
-// });
-
-// Force mobile animations
-document.addEventListener("DOMContentLoaded", function() {
-  // Enable animations on mobile
-  document.body.classList.remove('data-disable-animations-onmobile');
-  
-  // Re-initialize animations
-  if (typeof window.liquidInit !== 'undefined') {
-    window.liquidInit();
-  }
-});
-
 </script>
 
 <script>
@@ -5107,23 +4702,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 
     
-<script>
-document.getElementById("downloadCreds").addEventListener("click", () => {
-    const link = document.createElement("a");
-    link.href = "./assets/pdf/creds.pdf";   // path to your PDF file
-    link.download = "creds.pdf";
-    link.click();
-});
 
-document.getElementById("downloadCreds2").addEventListener("click", () => {
-    const link = document.createElement("a");
-    link.href = "./assets/pdf/creds.pdf";   // path to your PDF file
-    link.download = "creds.pdf";
-    link.click();
-});
-</script>
-
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
   
   <script>
@@ -5135,11 +4714,6 @@ document.getElementById("downloadCreds2").addEventListener("click", () => {
       grabCursor: true,
       loop: true,
       effect: 'slide', // Using slide effect for smoothness
-      pagination: {
-        el: '.swiper-pagination',
-        clickable: true,
-        dynamicBullets: true,
-      },
       navigation: {
         nextEl: '.swiper-button-next',
         prevEl: '.swiper-button-prev',
@@ -5156,34 +4730,6 @@ document.getElementById("downloadCreds2").addEventListener("click", () => {
         1024: { 
           slidesPerView: 3,
           spaceBetween: 30
-        }
-      },
-      // Enable smooth transitions
-      on: {
-        init: function () {
-          // Add transition classes after initialization
-          setTimeout(() => {
-            document.querySelectorAll('.swiper-slide').forEach(slide => {
-              slide.style.transition = 'transform 0.5s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease';
-            });
-          }, 100);
-        },
-        slideChangeTransitionStart: function () {
-          // Add active class for smooth transition
-          document.querySelectorAll('.swiper-slide').forEach(slide => {
-            slide.classList.remove('swiper-slide-active', 'swiper-slide-next', 'swiper-slide-prev');
-          });
-        },
-        slideChangeTransitionEnd: function () {
-          // Update classes after transition ends
-          const activeSlide = this.slides[this.activeIndex];
-          if (activeSlide) activeSlide.classList.add('swiper-slide-active');
-          
-          const nextSlide = this.slides[this.activeIndex + 1];
-          if (nextSlide) nextSlide.classList.add('swiper-slide-next');
-          
-          const prevSlide = this.slides[this.activeIndex - 1];
-          if (prevSlide) prevSlide.classList.add('swiper-slide-prev');
         }
       }
     });
@@ -5211,7 +4757,7 @@ document.getElementById("downloadCreds2").addEventListener("click", () => {
       // Wait for transition to finish before hiding
       setTimeout(() => {
         modal.style.display = 'none';
-        iframe.src = '';
+        iframe.removeAttribute('src');
       }, 300);
     });
 
@@ -5221,7 +4767,7 @@ document.getElementById("downloadCreds2").addEventListener("click", () => {
         modal.classList.remove('active');
         setTimeout(() => {
           modal.style.display = 'none';
-          iframe.src = '';
+          iframe.removeAttribute('src');
         }, 300);
       }
     });
@@ -5275,6 +4821,8 @@ document.addEventListener('DOMContentLoaded', function() {
   
   // Add keyboard shortcut (M key for mute/unmute)
   document.addEventListener('keydown', function(event) {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    if (event.target.closest('input, textarea, select')) return; // don't toggle while typing
     if (event.key === 'm' || event.key === 'M') {
       toggleMute();
     }
@@ -5295,23 +4843,16 @@ document.addEventListener('DOMContentLoaded', function() {
     speakerControl.style.display = 'none'; // Hide control if video fails
   });
   
-  // Store mute preference in localStorage
-  video.addEventListener('volumechange', function() {
-    localStorage.setItem('videoMuted', video.muted);
-  });
-  
-  // Load mute preference from localStorage
-  const savedMuteState = localStorage.getItem('videoMuted');
-  if (savedMuteState !== null) {
-    video.muted = savedMuteState === 'true';
-    
-    // Update UI based on saved state
-    if (!video.muted) {
-      speakerIcon.className = 'fas fa-volume-up';
-      speakerControl.classList.add('unmuted');
-      tooltip.textContent = 'Click to mute';
-    }
+  // Always start muted: browsers block autoplay with sound, which used to
+  // leave returning visitors with a frozen banner.
+
+  // Attach the video only after the page itself has loaded
+  function startVideo() {
+    video.src = window.innerWidth <= 768 ? video.dataset.srcMobile : video.dataset.src;
+    video.play().catch(() => {});
   }
+  if (document.readyState === 'complete') startVideo();
+  else window.addEventListener('load', startVideo);
 });
 </script>
 
@@ -5557,7 +5098,7 @@ const eventImages = {
 'https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562713/10_b5jh4o.webp',
 'https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562715/1_r94al3.webp',
 'https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562718/3_yejxgc.webp',
-'https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562721/2_gwymit.webp',,
+'https://res.cloudinary.com/djfnld6m7/image/upload/f_auto,q_auto,w_700/v1772562721/2_gwymit.webp',
   ]
 };
 
@@ -5636,6 +5177,10 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 
   // Gallery Functions
+  function sized(url, width) {
+    return url.replace('w_700', 'w_' + width);
+  }
+
   function openGallery(eventId, title) {
     if (!eventImages[eventId] || eventImages[eventId].length === 0) {
       alert('No images available for this event yet.');
@@ -5648,7 +5193,7 @@ document.addEventListener('DOMContentLoaded', function() {
     loadGalleryImages();
     
     // FIXED: Properly lock scroll
-    scrollPosition = window.pageYOffset;
+    scrollPosition = window.scrollY;
     document.body.classList.add('modal-open');
     document.body.style.top = `-${scrollPosition}px`;
     
@@ -5672,13 +5217,13 @@ document.addEventListener('DOMContentLoaded', function() {
     const images = eventImages[currentEvent];
     if (!images || images.length === 0) return;
     
-    mainImage.src = images[currentImageIndex];
+    mainImage.src = sized(images[currentImageIndex], 1200);
     mainImage.alt = `Image ${currentImageIndex + 1} of ${images.length}`;
     
     thumbnailsContainer.innerHTML = '';
     images.forEach((imgSrc, index) => {
       const img = document.createElement('img');
-      img.src = imgSrc;
+      img.src = sized(imgSrc, 160);
       img.alt = `Thumbnail ${index + 1}`;
       img.className = index === currentImageIndex ? 'active' : '';
       img.addEventListener('click', () => selectImage(index));
@@ -5691,7 +5236,7 @@ document.addEventListener('DOMContentLoaded', function() {
   function selectImage(index) {
     currentImageIndex = index;
     const images = eventImages[currentEvent];
-    mainImage.src = images[currentImageIndex];
+    mainImage.src = sized(images[currentImageIndex], 1200);
     mainImage.alt = `Image ${currentImageIndex + 1} of ${images.length}`;
     
     document.querySelectorAll('#galleryThumbnails img').forEach((thumb, i) => {
@@ -5731,9 +5276,93 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
+<script>
+// Enquiry form (EmailJS)
+document.addEventListener('DOMContentLoaded', function () {
+  emailjs.init({
+    publicKey: 'OUqEl4GyQtu7PPwJT',
+    blockHeadless: true,
+    limitRate: { id: 'magic-form', throttle: 10000 },
+    // init() clears the built-in storage, which silently disables limitRate
+    storageProvider: {
+      get: async (key) => localStorage.getItem(key),
+      set: async (key, value) => localStorage.setItem(key, value),
+      remove: async (key) => localStorage.removeItem(key)
+    }
+  });
 
+  const form = document.getElementById('magic-form');
+  const status = document.getElementById('formStatus');
+  const button = form.querySelector('[type="submit"]');
+  const label = button.value;
 
+  function show(message, ok) {
+    status.textContent = message;
+    status.classList.toggle('is-error', !ok);
+  }
 
+  // The browser validates required fields and the email format before "submit" fires
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (button.disabled) return;
+    button.disabled = true;
+    button.value = 'Sending…';
+    show('', true);
+
+    emailjs.sendForm('service_dojvmrb', 'template_qt5e4vt', form)
+      .then(function () {
+        form.reset();
+        show('Thank you! Your message has been sent.', true);
+      }, function (error) {
+        console.error('Enquiry form failed', error);
+        show(error && error.status === 429
+          ? 'Please wait a few seconds before sending again.'
+          : 'Something went wrong. Please try again or email info@silvertreee.in.', false);
+      })
+      .finally(function () {
+        button.disabled = false;
+        button.value = label;
+      });
+  });
+});
+
+// Mobile menu: close the drawer, then scroll to the section
+document.addEventListener('DOMContentLoaded', function () {
+  const drawer = document.getElementById('lqd-drawer-main-navigation');
+  const trigger = document.querySelector('.nav-trigger');
+  const isOpen = () => drawer.classList.contains('is-active');
+
+  // The theme does not keep aria-expanded in sync
+  new MutationObserver(function () {
+    if (trigger.getAttribute('aria-expanded') !== String(isOpen())) {
+      trigger.setAttribute('aria-expanded', isOpen());
+    }
+  }).observe(drawer, { attributes: true, attributeFilter: ['class'] });
+
+  drawer.addEventListener('click', function (event) {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    if (isOpen()) trigger.click();
+    setTimeout(function () {
+      // Content loading on the way down can shift the target: correct once on arrival
+      document.addEventListener('scrollend', function () { target.scrollIntoView(); }, { once: true });
+      target.scrollIntoView({ behavior: 'smooth' });
+    }, 350);
+  });
+
+  // Keyboard support for elements that are not native buttons
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    const el = event.target.closest('[role="button"][tabindex]');
+    if (!el) return;
+    event.preventDefault();
+    el.click();
+  });
+});
+</script>
 
   </body>
 </html>
